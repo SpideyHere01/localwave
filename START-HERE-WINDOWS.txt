@@ -1,0 +1,24 @@
+LocalWave v2 — run on Windows
+==============================
+
+EASIEST (ready-made app, no Rust needed)
+----------------------------------------
+1. Unzip localwave-windows.zip anywhere (e.g. Desktop).
+2. Open the folder and double-click localwave.exe
+   - If Windows SmartScreen warns: More info -> Run anyway.
+     (It is unsigned because you built it yourself.)
+3. Press / to search, Enter to play, Space to pause,
+   Left/Right arrows to seek, q to quit.
+Songs download into the music folder next to the exe.
+
+FROM SOURCE (if you want to hack on it)
+---------------------------------------
+1. Install Rust:  winget install Rustlang.Rustup
+   (also install Visual Studio Build Tools with the C++ workload
+    if the installer asks for a linker)
+2. Unzip localwave-v2.zip, open a terminal in the localwave folder.
+3. cargo run --release
+
+Optional: Jamendo provider needs a free client_id from
+devportal.jamendo.com, set as environment variable JAMENDO_CLIENT_ID.
+Archive + Audius work with no setup.
